@@ -1,3 +1,3 @@
 # English Wiki
 
- - [JSON RPC]json-rpc)
+ - [JSON RPC](json-rpc)
